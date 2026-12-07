@@ -1,0 +1,131 @@
+{
+  "name": "v4：v3 基礎上依盤點補貨（招牌、紅茶五天；玉米與酸辣湯第4/5天；第5天紅茶18以符合80份上限）",
+  "pack": "official",
+  "days": [
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 18,
+          "price": 60
+        },
+        {
+          "name": "紅茶",
+          "qty": 16,
+          "price": 25
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 10,
+          "price": 80
+        },
+        {
+          "name": "酸辣湯",
+          "qty": 6,
+          "price": 35
+        }
+      ],
+      "promoCost": 0
+    },
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 13,
+          "price": 60
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 10,
+          "price": 80
+        },
+        {
+          "name": "紅茶",
+          "qty": 11,
+          "price": 25
+        },
+        {
+          "name": "酸辣湯",
+          "qty": 14,
+          "price": 35
+        }
+      ],
+      "promoCost": 0
+    },
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 33,
+          "price": 60
+        },
+        {
+          "name": "紅茶",
+          "qty": 18,
+          "price": 25
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 10,
+          "price": 80
+        },
+        {
+          "name": "酸辣湯",
+          "qty": 6,
+          "price": 35
+        }
+      ],
+      "promoCost": 0
+    },
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 24,
+          "price": 60
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 15,
+          "price": 80
+        },
+        {
+          "name": "紅茶",
+          "qty": 21,
+          "price": 25
+        },
+        {
+          "name": "酸辣湯",
+          "qty": 8,
+          "price": 35
+        }
+      ],
+      "promoCost": 0
+    },
+    {
+      "items": [
+        {
+          "name": "招牌鍋貼",
+          "qty": 22,
+          "price": 60
+        },
+        {
+          "name": "玉米鍋貼",
+          "qty": 23,
+          "price": 80
+        },
+        {
+          "name": "紅茶",
+          "qty": 18,
+          "price": 25
+        },
+        {
+          "name": "酸辣湯",
+          "qty": 17,
+          "price": 35
+        }
+      ],
+      "promoCost": 0
+    }
+  ]
+}
